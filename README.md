@@ -1,10 +1,15 @@
 <div align="center">
 
-# Hi, I'm Chibuikem Josh 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Chibuikem Josh, software engineer, backend and AI">
+</picture>
 
-### Software Engineer | Backend Systems | AI Engineering
+---
 
+<p>
 Building practical software, intelligent systems, and data-driven applications.
+</p>
 
 <p>
   <a href="https://github.com/ChibuikemJosh">
@@ -27,22 +32,36 @@ Building practical software, intelligent systems, and data-driven applications.
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science student at the University of Lagos, Nigeria, interested in building reliable software systems and applying technology to real-world problems.
+I'm a Software engineer and a Computer Science student at the University of Lagos, Nigeria, interested in building reliable software systems and applying technology to real-world problems.
 
 My work spans backend engineering, AI integration, financial technology, and data-driven applications. I enjoy understanding how systems work under the hood, making thoughtful architectural decisions, and turning ideas into working software.
 
-* 🔭 **Currently building:** [MarketPulse](https://github.com/ChibuikemJosh/MarketPulse) and developing the Nexa AI concept.
-* ⚙️ **Engineering focus:** Backend architecture, API development, databases, caching, and scalable applications.
-* 🤖 **AI interests:** AI orchestration, LLM integration, machine learning, and intelligent systems.
-* 📈 **Fintech interests:** Financial data, stock analysis, quantitative methods, and market-data applications.
-* 🌱 **Currently exploring:** Distributed systems, software architecture, and applied machine learning.
-* 🤝 **Open to:** Interesting engineering projects, open-source contributions, and technical collaborations.
+- 🔭 **Currently building:** [ForgeGuard](https://github.com/ChibuikemJosh/ForgeGuard), [MarketPulse](https://github.com/ChibuikemJosh/MarketPulse) and [Forge](https://github.com/ChibuikemJosh/Forge)
+- ⚙️ **Engineering focus:** backend architecture and logic, API development, databases, caching, scalable applications
+- 🤖 **AI interests:** AI and agentic orchestration, LLM integration, machine learning, intelligent systems
+- 📈 **Fintech interests:** financial data, stock analysis, quantitative methods, market-data applications
+- 🌱 **Exploring:** distributed systems, software architecture, applied machine learning
+- 🤝 **Open to:** interesting engineering projects, open-source contributions, technical collaborations
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
+  <img src="assets/projects-light.svg" alt="Projects">
+</picture>
 
-## 🛠️ Tech Stack
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [**ForgeGuard**](https://github.com/ChibuikemJosh/ForgeGuard) · [live](https://forge-guard-mu.vercel.app) | AI-powered software engineering and security analysis environment. Inspects existing projects, builds a read-only SourceGraph from their structure, and investigates user-defined security or business rules with a Meta Muse-powered agent. | Python |
+| [**MarketPulse**](https://github.com/ChibuikemJosh/MarketPulse) | AI-powered market intelligence dashboard and discovery engine: personalized asset ranking via exponential decay, real-time multi-market data sync, and machine learning for trend predictions and sentiment suggestions. | Python · FastAPI · Redis · JavaScript · financial data APIs |
+| [**EduByte-AI**](https://github.com/ChibuikemJosh/EduByte-AI) · [live](https://edubyte-ai.vercel.app) | Adaptive learning engine that turns unstructured documents into personalized, curriculum-aligned courses and quizzes, with cross-subject prerequisite testing. Available on web and WhatsApp. | Python |
+| [**TrustLedger**](https://github.com/ChibuikemJosh/TrustLedger) | Agent-linked economic engine for Nigeria's informal markets: Voice-ERP, OCR for migrating historical ledgers, and Graph AI to match labor and credit, powered by the Opay API stack. | TypeScript |
+| [**SmartSync**](https://github.com/ChibuikemJosh/SmartSync) · [live](https://smart-sync-two.vercel.app) | The same idea built on the Squad API stack: Voice-ERP, OCR ledger migration, and Graph AI to match labor and credit. | TypeScript |
 
-### Programming Languages
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Stack">
+</picture>
+
+### Programming languages
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,r,bash" alt="Python, C, C++, Java, JavaScript, R, and Bash"/>
@@ -97,44 +116,16 @@ My work spans backend engineering, AI integration, financial technology, and dat
 
 ---
 
-## 🚀 Featured Projects
-
-### 📈 MarketPulse
-
-**Financial-market analysis and stock-screening platform**
-
-Developing a platform focused on market data, stock performance, interactive charts, and financial insights, with an emphasis on backend architecture and data handling.
-
-**Technology:** Python · FastAPI · Redis · JavaScript · Financial Data APIs
-
-<p>
-  <a href="https://github.com/ChibuikemJosh/MarketPulse">
-    <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View MarketPulse Repository"/>
-  </a>
-</p>
-
-### 🧠 Nexa AI
-
-**Where Intelligence Meets Integration.**
-
-Developing the concept for an AI-focused platform exploring intelligent orchestration, model routing, task decomposition, and integration between specialized AI systems.
-
-**Areas of interest:** AI Engineering · LLM Integration · Model Routing · Multi-Agent Systems
-
-*Currently in development; public repository coming later.*
-
----
-
 ## 📊 GitHub Statistics
 
 <div align="center">
 
 <a href="https://github.com/ChibuikemJosh">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ChibuikemJosh&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
+  <img height="195" src="https://github-readme-stats.vercel.app/api?username=ChibuikemJosh&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics"/>
 </a>
 
 <a href="https://github.com/ChibuikemJosh">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChibuikemJosh&layout=donut&langs_count=10&stats_format=percentages&hide_border=true&theme=tokyonight" alt="Most used programming languages by repository code composition"/>
+  <img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChibuikemJosh&layout=compact&langs_count=10&hide_border=true&theme=tokyonight" alt="Most used programming languages by repository code composition"/>
 </a>
 
 <br/>
@@ -165,7 +156,6 @@ Developing the concept for an AI-focused platform exploring intelligent orchestr
 
 </div>
 
-
 ---
 
 ## 🎯 Interests
@@ -179,40 +169,20 @@ Beyond writing code, I'm interested in the broader engineering and research chal
 * **Developer Tools:** Improving development workflows, testing, debugging, and software delivery.
 * **Entrepreneurship:** Turning technical ideas into useful products and learning from the process of building them.
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/connect-dark.svg">
+  <img src="assets/connect-light.svg" alt="Connect">
+</picture>
 
-## 🌐 Connect With Me
-
-<div align="center">
-
-  <a href="https://github.com/ChibuikemJosh">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  
-  <a href="https://www.linkedin.com/in/chibuikem-egbuchiri-8b762b377">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://x.com/ChibuikemE95927">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-  </a>
-  <a href="https://instagram.com/chibuikem_josh1">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="https://facebook.com/profile.php?id=61578867234251">
-    <img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
-  </a>
-  <a href="https://discord.com/1397374907880575017">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
-  </a>
-  <a href="https://www.reddit.com/user/Some-Razzmatazz-5774/">
-    <img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"/>
-  </a>
-  <a href="https://www.threads.com/@chibuikem_josh1">
-    <img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads"/>
-  </a>
-
-</div>
-
+<p>
+  <a href="https://www.linkedin.com/in/chibuikem-egbuchiri-8b762b377"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://x.com/ChibuikemE95927"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://instagram.com/chibuikem_josh1"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://facebook.com/profile.php?id=61578867234251"><img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+  <a href="https://discord.com/1397374907880575017"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://www.reddit.com/user/Some-Razzmatazz-5774/"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"></a>
+  <a href="https://www.threads.com/@chibuikem_josh1"><img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads"></a>
+</p>
 
 ---
 
@@ -223,3 +193,4 @@ Beyond writing code, I'm interested in the broader engineering and research chal
 *Turning ideas into working software, one commit at a time.*
 
 </div>
+
