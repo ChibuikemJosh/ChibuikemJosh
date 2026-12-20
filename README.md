@@ -50,11 +50,12 @@ My work spans backend engineering, AI integration, financial technology, and dat
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [**ForgeGuard**](https://github.com/ChibuikemJosh/ForgeGuard) · [live](https://forge-guard-mu.vercel.app) | AI-powered software engineering and security analysis environment. Inspects existing projects, builds a read-only SourceGraph from their structure, and investigates user-defined security or business rules with a Meta Muse-powered agent. | Python |
-| [**MarketPulse**](https://github.com/ChibuikemJosh/MarketPulse) | AI-powered market intelligence dashboard and discovery engine: personalized asset ranking via exponential decay, real-time multi-market data sync, and machine learning for trend predictions and sentiment suggestions. | Python · FastAPI · Redis · JavaScript · financial data APIs |
+| [**ForgeGuard**](https://github.com/ChibuikemJosh/ForgeGuard) · [live](https://forge-guard-mu.vercel.app) | AI-powered software engineering and security analysis environment. Inspects existing projects, builds a read-only SourceGraph from their structure, and investigates user-defined security or business rules with a Meta Muse-powered agent. |  Python · FastAPI · Redis · JavaScript · React · Typescript · LangGraph · LangChain |
+| [**MarketPulse**](https://github.com/ChibuikemJosh/MarketPulse) · [live](https://marketpulse-gxdo.onrender.com) | AI-powered market intelligence dashboard and discovery engine: personalized asset ranking via exponential decay, real-time multi-market data sync, and machine learning for trend predictions and sentiment suggestions. | Python · FastAPI · Redis · JavaScript · financial data APIs |
 | [**EduByte-AI**](https://github.com/ChibuikemJosh/EduByte-AI) · [live](https://edubyte-ai.vercel.app) | Adaptive learning engine that turns unstructured documents into personalized, curriculum-aligned courses and quizzes, with cross-subject prerequisite testing. Available on web and WhatsApp. | Python |
 | [**TrustLedger**](https://github.com/ChibuikemJosh/TrustLedger) | Agent-linked economic engine for Nigeria's informal markets: Voice-ERP, OCR for migrating historical ledgers, and Graph AI to match labor and credit, powered by the Opay API stack. | TypeScript |
 | [**SmartSync**](https://github.com/ChibuikemJosh/SmartSync) · [live](https://smart-sync-two.vercel.app) | The same idea built on the Squad API stack: Voice-ERP, OCR ledger migration, and Graph AI to match labor and credit. | TypeScript |
+| **Forge** | Forge is an AI-assisted software engineering environment designed to help developers design, build, understand, and evolve software systems through intelligent agents and interactive visual representations of code. | Python · FastAPI · Redis · JavaScript · React · Typescript · LangGraph · LangChain |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
